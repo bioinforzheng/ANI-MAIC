@@ -1,0 +1,15 @@
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 测试文件夹
+ceshi/
+ceshi2/
+ceshi3/
+
+# 日志/临时文件
+*.log
+*.tmp
+*.bak
